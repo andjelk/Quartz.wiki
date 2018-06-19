@@ -1,1 +1,1 @@
-## As soon Quartz operating system implements any kind of user interaction; This Wiki will be expanded.
+Browse [the website](thontelix.ueuo.com/quartz.htm).
